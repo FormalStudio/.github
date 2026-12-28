@@ -35,7 +35,7 @@ Built on NativeDesktop, so each app looks like it belongs on the platform it run
 
 ## Apple ecosystem
 
-On Omarchy, start with the [Arch packages](https://github.com/FormalStudio/omarchy-packages) for AirPods and iPhone. You can keep your current desktop.
+On Omarchy, start with the [Arch packages](https://github.com/FormalStudio/omarchy-packages) for Messages, AirPods and iPhone.
 
 | Device or service | What you can do |
 |---|---|
@@ -43,7 +43,8 @@ On Omarchy, start with the [Arch packages](https://github.com/FormalStudio/omarc
 | [LibrePods](https://github.com/FormalStudio/librepods/tree/linux-ble-adv-monitor) | Follow AirPods Bluetooth advertisements with our Linux fork |
 | [iPhone Bridge](https://github.com/FormalStudio/omarchy-iphone/tree/le-bearer) | Read and dismiss notifications, check the phone’s battery and control music. [ancs4linux](https://github.com/FormalStudio/ancs4linux/tree/reconnect-advert) handles notifications over Bluetooth. |
 | [FormalShell](https://github.com/FormalStudio/FormalShell) | Mirror an iPhone screen and receive AirPlay streams through UxPlay |
-| [Messages](https://github.com/FormalStudio/messages) | Send iMessages on Linux, Windows and macOS through [Petrel](https://github.com/FormalStudio/petrel) or BlueBubbles on your Mac |
+| [Petrel](https://github.com/FormalStudio/petrel) | Serve iMessage from your Mac with System Integrity Protection on. Each Mac user can pair their own devices. |
+| [Messages](https://github.com/FormalStudio/messages) | Send iMessages on Linux, Windows and macOS through Petrel or BlueBubbles. [Set up Messages and Petrel on Omarchy](https://github.com/FormalStudio/omarchy-packages#messages-and-petrel) |
 
 ## Nothing and CMF
 
